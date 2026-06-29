@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>SignUp form</title>
+</head>
+<body>
+    <header></header>
+    <main>
+        <form>
+            <h1>Signup</h1>
+    
+            <div class="input-group">
+                <label for="name">Full Name</label>
+                <input 
+                    type="text"
+                    id="name"
+                    name="name"
+                    required/>
+            </div>
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input 
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                />
+            </div>
+
+            <div class="input-group">
+                <label for="password">password</label>
+                <input 
+                    type="password"
+                    id="password"
+                    name="password"
+                    required
+                />
+            </div>
+
+            <div class="input-group">
+                <label for="confirm-password">Confirm Password</label>
+                <input 
+                    type="password"
+                    id="confirm-password"
+                    name="confirm-password"
+                    required
+                />
+            </div>
+
+            <div class="input-group">
+                <label for="dob">Date of Birth</label>
+                <input 
+                    type="date"
+                    id="dob"
+                    name="dob"
+                    required
+                />
+            </div>
+
+            <div class="radio-group">
+                <label>
+                    <input 
+                        type="radio"
+                        name="profession"
+                        value="student"
+                        required/>
+                    Student
+                </label>
+
+                <label>
+                    <input 
+                        type="radio"
+                        name="profession"
+                        value="employee"
+                    />
+                    Employee
+                </label>
+            </div>
+
+            <label class="checkbox">
+                <input 
+                    type="checkbox"
+                    required
+                />
+                I agree to all the Terms and Conditions
+            </label>
+
+            <button type="submit">
+                Signup
+            </button>
+            
+        </form>
+    </main>
+
+    <footer></footer>
+    
+</body>
+</html>
